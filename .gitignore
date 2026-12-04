@@ -13,3 +13,9 @@ images/Syllabus.pdf
 # Files Windows and OneDrive create on their own
 Thumbs.db
 desktop.ini
+
+# Whats in the node_modules folder
+node_modules/
+
+# API keys and other sensitive information
+.env
